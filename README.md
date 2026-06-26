@@ -1,4 +1,5 @@
 # <p align="center">Base on BP Neural Network's Temperature forecast</p>
+> *I have changed the method to achieve better forecast result,welcome to visit [Base-on-LSTM-SE-For-Temperature-Prediction](https://github.com/KrisitVvv/Base-on-LSTM-SE-For-Temperature-Prediction),hope it can help you to solve some problems*
 ## Introduction
 This project is a temperature forecast based on the BP neural network.I just use small dataset to train the model，therefore the model is not very accurate.
 
